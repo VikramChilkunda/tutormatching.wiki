@@ -1,0 +1,1 @@
+This is an explanation of the general design of this amazing website
